@@ -1,4 +1,4 @@
-const CACHE_NAME = 'amozyar-web-v1';
+const CACHE_NAME = 'amozyar-web-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
