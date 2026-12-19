@@ -1,0 +1,27 @@
+{
+  "name": "آموزیار — مدیریت کلاس ابتدایی",
+  "short_name": "آموزیار",
+  "description": "همراه هوشمند معلم ابتدایی؛ حضور و غیاب، آزمون توصیفی، سطوح عملکرد و کارنامه",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "fa",
+  "background_color": "#FAF6F1",
+  "theme_color": "#FF5B26",
+  "icons": [
+    {
+      "src": "app-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "app-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
